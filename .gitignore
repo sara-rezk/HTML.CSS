@@ -1,0 +1,6 @@
+# Visual Studio Code ayarlarını ve geçici dosyalarını hariç tut
+.vscode/
+
+# Gerekli olabilecek diğer genel dışlamalar:
+# *.log
+# *.tmp
